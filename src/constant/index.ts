@@ -4,6 +4,8 @@ const { width } = Dimensions.get("window");
 
 export const WHITE = "rgb(100, 133, 68)";
 export const BLACK = "rgb(230, 233, 198)";
+export const HIGHLIGHT = "rgba(255, 255, 0, 0.5)"; // Yellow tint for selection
+export const MOVE_DOT = "rgba(100, 100, 100, 0.3)"; // Dot color for valid moves
 
 export const PIECES: Pieces = {
     br: require("assets/images/br.png"),
